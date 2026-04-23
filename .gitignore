@@ -1,0 +1,27 @@
+# Python
+backend/venv/
+__pycache__/
+*.pyc
+
+# Flask
+instance/
+.env
+
+# Flutter / Dart
+frontend/movie_app/.dart_tool/
+frontend/movie_app/.packages
+frontend/movie_app/build/
+frontend/movie_app/.flutter-plugins
+frontend/movie_app/.flutter-plugins-dependencies
+
+# Android generated
+frontend/movie_app/android/.gradle/
+frontend/movie_app/android/app/build/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
